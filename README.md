@@ -511,22 +511,10 @@ Production deployment
 
 The project documentation describes the objectives, architecture, database design, implementation, features, and conclusion of Task Pilot.
 
-👨‍🎓 Author
 
+Thank You
 Suvranil Das
-
 MCA
 School of Information Science and Technology
 Maulana Abul Kalam Azad University of Technology, West Bengal
 
-🔗 Repository
-
-GitHub:
-
-https://github.com/suvranildas/Employee-Task-Manager
-
-📄 License
-
-This project is intended primarily for academic and learning purposes.
-
-⭐ If you find this project useful, consider giving the repository a star!
